@@ -1,5 +1,5 @@
 {
-  "name": "npm-search-mcp-server",
+  "name": "@iflow-mcp/btwiuse_npm-search-mcp-server",
   "version": "0.1.1",
   "description": "MCP server for searching npm",
   "license": "MIT",
@@ -9,7 +9,7 @@
   "bugs": "https://github.com/modelcontextprotocol/servers/issues",
   "type": "module",
   "bin": {
-    "npm-search-mcp-server": "dist/index.js"
+    "iflow-mcp-btwiuse-npm-search-mcp-server": "dist/index.js"
   },
   "files": [
     "dist"

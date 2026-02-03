@@ -1,0 +1,13 @@
+[2026-02-03] [开始] 项目处理开始
+[2026-02-03] [成功] 获取项目: fork并克隆项目成功
+[2026-02-03] [成功] 阅读代码: 项目分析完成
+- 项目类型: Node.js MCP服务端
+- 支持协议: stdio
+- 提供工具: search_npm_packages
+- 不是SKILL项目
+- 项目未过期
+[2026-02-03] [成功] 本地测试: 构建和测试成功
+- 包名: @iflow-mcp/btwiuse_npm-search-mcp-server
+- Bin key: iflow-mcp-btwiuse-npm-search-mcp-server
+- 工具数量: 1个
+- 环境变量: 无
